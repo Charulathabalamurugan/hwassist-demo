@@ -21,10 +21,3 @@ Do not run the app as root. Allow one exact command with `sudo visudo` (check pa
 - Privacy: everything stays on the machine.
 - Portability: missing tools or permissions give "I don't know". Non-PCI GPUs (many ARM boards) are not detected.
 
-## Against the reference guide
-Used: allow-list, no shell, scoped sudo, tool discovery, cached results for follow-ups, /sys DMI fallback, local LLM.
-Not used: Typer/Textual and `jc` (extra installs), background root daemon (too much for a demo), cloud LLM (privacy).
-
-## Windows
-`python test.py` then `python assistant.py` in PowerShell. Uses constant PowerShell/CIM queries (tools_win.py); no admin or sudo steps.
-Values come from firmware and can be incomplete. Tested with sample data only, not on a real Windows machine.
